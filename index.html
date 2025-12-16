@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support – HolidayPlaner</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; max-width: 820px; margin: 40px auto; padding: 0 16px; line-height: 1.55; }
+    header { margin-bottom: 24px; }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .card { border: 1px solid rgba(127,127,127,.25); border-radius: 14px; padding: 16px; margin: 14px 0; }
+    a { color: inherit; }
+    .muted { opacity: .75; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    @media (min-width: 720px){ .grid { grid-template-columns: 1fr 1fr; } }
+    code { background: rgba(127,127,127,.15); padding: 2px 6px; border-radius: 8px; }
+    ul { margin: 8px 0 0 18px; }
+  </style>
+</head>
+
+<body>
+  <header>
+    <h1>Support – HolidayPlaner</h1>
+    <div class="muted">Hier findest du Hilfe, Kontakt und häufige Fragen zur App.</div>
+  </header>
+
+  <div class="grid">
+    <section class="card">
+      <h2>Kontakt</h2>
+      <p>
+        Schreib uns bei Fragen, Feedback oder Problemen:
+        <br />
+        <strong>E-Mail:</strong> <a href="mailto:nflorschuetz0108@gmail.com">nflorschuetz0108@gmail.com</a>
+      </p>
+      <p class="muted">
+        Tipp: Bitte gib dein iPhone-Modell, iOS-Version und die App-Version an.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>FAQ</h2>
+      <ul>
+        <li><strong>Wie erstelle ich eine Reise?</strong> In „Trips“ auf <code>+</code> tippen.</li>
+        <li><strong>Wie speichere ich Ziele?</strong> In den Empfehlungen auf „Merken“ tippen.</li>
+        <li><strong>Wo sind meine gemerkten Ziele?</strong> In „Trips“ auf „Gemerkt“ umschalten.</li>
+        <li><strong>Premium gekauft, aber nicht aktiv?</strong> Unten auf „Käufe wiederherstellen“ tippen.</li>
+      </ul>
+    </section>
+  </div>
+
+  <section class="card">
+    <h2>Probleme lösen</h2>
+    <ul>
+      <li><strong>App reagiert komisch:</strong> App vollständig schließen und neu öffnen.</li>
+      <li><strong>Premium/Restore klappt nicht:</strong> Prüfe, ob du mit der richtigen Apple-ID angemeldet bist.</li>
+      <li><strong>Weather/Maps:</strong> Standortrechte in iOS Einstellungen prüfen (falls verwendet).</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Käufe wiederherstellen</h2>
+    <p>
+      Falls du Premium bereits gekauft hast: In der Paywall auf <strong>„Restore / Käufe wiederherstellen“</strong> tippen.
+      Das funktioniert nur, wenn der Kauf wirklich mit deiner Apple-ID existiert.
+    </p>
+  </section>
+
+  <footer class="muted" style="margin-top:28px;">
+    © <span id="y"></span> HolidayPlaner – Support
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
